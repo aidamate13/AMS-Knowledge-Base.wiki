@@ -1,0 +1,1 @@
+EXIT_SAPMM06E_001 implementation example
