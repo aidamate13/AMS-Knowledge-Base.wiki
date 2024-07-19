@@ -23,9 +23,9 @@ Welcome to the AMS-Knowledge-Base wiki!
 
 
 ## > Reports
-### > > > ALV 
+### > > >  ALV 
 
-### > > > Batch Input
+### > > >  Batch Input
 
 ### > > > Upload file from presentation layer (Desktop)
 
