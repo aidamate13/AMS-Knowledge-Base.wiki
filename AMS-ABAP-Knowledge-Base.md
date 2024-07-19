@@ -4,6 +4,10 @@ Welcome to the AMS-Knowledge-Base wiki!
 ## Contents
 > Standard Flow/Transaction Enhancement
 > > MM Transactions
-> > > MIGO
+> > > MIGO - Goods Receipt Material Document
 
-> > > [ME21N/ME22n/ME23n](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/ME21N-ME22n-ME23n-Enhancement)
+> > > [ME21N/ME22n/ME23n - Purchase Order](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/ME21N-ME22n-ME23n-Enhancement)
+
+> > > MIRO - Incoming Invoice
+
+> > > ME51n/ME52n/ME53n - Purchase Requisitions
