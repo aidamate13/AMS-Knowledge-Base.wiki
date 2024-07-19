@@ -20,3 +20,35 @@ Welcome to the AMS-Knowledge-Base wiki!
 > > > VA21/VA22/VA23 - Quotation
 
 > > > VL01N/VL02N/VL03N - Outbound Delivery
+
+
+## > Reports
+### > > ALV 
+
+### > > Batch Input
+
+### > > Upload file from presentation layer (Desktop)
+
+### > > Download file to presentation layer (Desktop)
+
+### > > Upload file to application server (AL11)
+
+### > > Download file from application server (AL11)
+
+### > > ALV 
+
+
+
+## > Queries
+
+
+
+## > Routines
+
+
+
+## > Validations/Substitutions
+
+
+
+
