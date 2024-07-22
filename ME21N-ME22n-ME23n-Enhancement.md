@@ -6,7 +6,6 @@
 * EXIT_SAPMM06E_005: Function exit for customer-specific checks.
 
 # BAdIs
-* ME_PROCESS_PO_CUST: BAdI for processing of purchase order.
-* * Example in SAP NetWeaver
+* [ME_PROCESS_PO_CUST](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/ME_PROCESS_PO_CUST) BAdI for processing of purchase order.
 * ME_GUI_PO_CUST: BAdI for modifying the purchase order screen.
 * ME_PROCESS_REQ_CUST: BAdI for processing purchase requisitions related to purchase orders.
