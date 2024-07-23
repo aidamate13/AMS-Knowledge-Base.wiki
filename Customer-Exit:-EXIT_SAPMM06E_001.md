@@ -9,6 +9,7 @@ SAP NetWeaver --> Valentino S4D
 
 We take the content of the NAME field and visit t-code 'SMOD' 
 Here we can see all the objects/enhancements available for the MM06E003
+
 ![image](https://github.com/user-attachments/assets/8c0a65d4-fcc4-4f35-8b1b-9bdd8ca97b88)
 
 
