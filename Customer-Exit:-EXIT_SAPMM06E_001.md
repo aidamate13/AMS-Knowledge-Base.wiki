@@ -1,6 +1,5 @@
 EXIT_SAPMM06E_001 implementation example
 
-SAP NetWeaver --> Valentino S4D
 
 ![image](https://github.com/user-attachments/assets/a6804101-eb17-4714-a143-1092a0d0ede4)
 
