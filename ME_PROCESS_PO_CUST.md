@@ -1,4 +1,3 @@
-SAP Netweaver --> Valentino S4D
 
 ![image](https://github.com/user-attachments/assets/b86c8cd4-74a9-487d-b0af-a9ffb86f648f)
 
