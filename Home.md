@@ -58,3 +58,9 @@
 
 ### How to debug a scheduled job
 > > > [JOB Debugging]()
+
+### How to debug a table to modify the entries
+> > > [Table Debugging]()
+
+### How to debug a workflow
+> > > [Workflow Debugging]()
