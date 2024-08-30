@@ -65,12 +65,13 @@ Return: The current block (such as a routine, module function, etc.) will be ful
 Continue: Process the code until the next Break point / Watchpoint. If there is none / no more, the program will be executed in full, and the debugger will close.
 
 5. Go to statement: It is possible to move to a specific location in the code. To move the cursor to the desired location, right click on the desired operation and choose: Goto Statement. Your cursor will then move to that location.
-## 
+
 ![image](https://github.com/user-attachments/assets/917e34ad-dbb5-4f33-9228-04abcb41c8bf)
+
+![image](https://github.com/user-attachments/assets/86fda690-b18f-4f68-b7cc-5d05305e4a31)
 
 > [!TIP]
 > Shortcut for Goto: CTRL + SHIFT + Left Click
-
 
 ### Useful information
 
@@ -83,3 +84,19 @@ There are also other useful information and buttons on top.
 3. We can see on what iteration of a loop we are. We can see also on what position a row was inserted or appended into a table etc.
 
 4. If you cannot find the on which line is your cursor, just simple click the button. It will “move” you to the cursor location even if you are on a different stack.
+
+![image](https://github.com/user-attachments/assets/24523c22-eca5-420c-ab52-16e437611450)
+
+### Is there any other way to trigger the debugger?
+
+Except of the “/h” command to trigger the debugger we can also trigger it from the code by creating/putting some breakpoints.
+
+There are different types of breakpoint:
+
+- Session breakpoint
+![image](https://github.com/user-attachments/assets/e952782f-dba3-4d9a-902b-b8689a3f85d2)
+
+- External breakpoint
+![image](https://github.com/user-attachments/assets/6a931cfa-a376-4428-8cfc-20c190196c92)
+
+There are also different variants of breakpoints:
