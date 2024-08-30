@@ -56,7 +56,7 @@
 
 > > > [An introduction to debugger - Debugger intro](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Debugger-intro)
 
-> > > [An introduction to watchpoints - Debugger watchpoint](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Debugger-intro)
+> > > [An introduction to watchpoints - Debugger watchpoint](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Debugger-watchpoint)
 
 > > > [How to search for User Exit, BADIs (Business Add in) - User Exit/BADIs](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/User-Exit---BADIs)
 
