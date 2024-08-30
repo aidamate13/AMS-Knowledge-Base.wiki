@@ -37,7 +37,7 @@ the following class that is triggered before the call of the BADI’s.
 > * Implementing class name automatically created
 > * Uses proxy class (CL_EXITHANDLER)
 > * Not using Fallback Class
-> * Implementation done in SE19
+> * Implementation done in SE18/SE19
 > 
 > Kernal BADI:
 > * We have to create interface
