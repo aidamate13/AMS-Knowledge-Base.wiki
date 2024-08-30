@@ -53,14 +53,10 @@
 
 
 ## Debugging
-### How to search for User Exit, BADIs (Business Add in)
-> > > [User Exit/BADIs](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/User-Exit---BADIs)
+> > > [How to search for User Exit, BADIs (Business Add in) - User Exit/BADIs](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/User-Exit---BADIs)
 
-### How to debug a scheduled job
-> > > [JOB Debugging]()
+> > > [How to debug a scheduled job - JOB Debugging]()
 
-### How to debug a table to modify the entries
-> > > [Table Debugging]()
+> > > [How to debug a table to modify the entries - Table Debugging]()
 
-### How to debug a workflow
-> > > [Workflow Debugging]()
+> > > [How to debug a workflow - Workflow Debugging]()
