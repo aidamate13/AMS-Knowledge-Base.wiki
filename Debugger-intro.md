@@ -100,3 +100,13 @@ There are different types of breakpoint:
 ![image](https://github.com/user-attachments/assets/6a931cfa-a376-4428-8cfc-20c190196c92)
 
 There are also different variants of breakpoints:
+
+| Type of Breakpoint | Description |
+| :---         |     :---      |
+| Static | A user-specific breakpoint is inserted   in the source code as an ABAP statement using the keyword BREAK-POINT. A non   user-specific breakpoint is set in   the ABAP Editor using the BREAK user name statement. |
+| Directly set dynamic breakpoints | Can be set in the ABAP Editor or the   Debugger by double-clicking a line, for example. Dynamic breakpoints are   always user-specific, and are deleted when you log off from the   R/3 System. |
+| Breakpoints at Statements | The Debugger stops the program   immediately before the specified statement is executed. |
+| Breakpoints at Subroutines | The Debugger stops the program   immediately before the specified subroutine is called. |
+| Breakpoints at function modules | The Debugger stops the program   immediately before the specified function module is called. |
+| Breakpoints at Methods     | The Debugger stops the program   immediately before the specified method is called. |
+| Breakpoints at exceptions and system   exceptions     | The Debugger stops the program   immediately after a system exception, that is, after a runtime error has been intercepted. |
