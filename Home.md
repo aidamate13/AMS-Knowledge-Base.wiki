@@ -54,4 +54,4 @@
 
 ## Debugging
 ### How to search for User Exit, BADIs (Business Add in)
-> > > [User Exit/BADIs]()
+> > > [User Exit/BADIs](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/User-Exit---BADIs)
