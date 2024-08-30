@@ -2,8 +2,8 @@
 ![knowledgebase-structure-1024x486](https://github.com/user-attachments/assets/d198c0a1-5ddf-4ae0-9ef0-37f894a0ea99)
 
 ## Contents
-## > Standard Flow/Transaction Enhancement
-### > > MM Transactions
+##  Standard Flow/Transaction Enhancement
+### MM Transactions
 > > > MIGO - Goods Receipt Material Document
 
 > > > [ME21N/ME22n/ME23n - Purchase Order](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/ME21N-ME22n-ME23n-Enhancement)
@@ -14,7 +14,7 @@
 
 > > > MM01/MM02/MM03 - Material Master
 
-### > > SD Transactions
+### SD Transactions
 > > > VA01/VA02/VA03 - Sales Order
 
 > > > VA21/VA22/VA23 - Quotation
@@ -22,7 +22,7 @@
 > > > VL01N/VL02N/VL03N - Outbound Delivery
 
 
-## > Reports
+##  Reports
 > > >  ALV 
 
 > > >  Batch Input
@@ -37,15 +37,15 @@
 
 
 
-## > Queries
+##  Queries
 
 
 
-## > Routines
+##  Routines
 
 
 
-## > Validations/Substitutions
+##  Validations/Substitutions
 
 
 
