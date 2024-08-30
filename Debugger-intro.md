@@ -73,7 +73,7 @@ Continue: Process the code until the next Break point / Watchpoint. If there is 
 > [!TIP]
 > Shortcut for Goto: CTRL + SHIFT + Left Click
 
-### Useful information
+### Useful information.
 
 There are also other useful information and buttons on top.
 
