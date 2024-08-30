@@ -36,7 +36,7 @@ Type=SystemCommand
 
 ### Change from classic to newer debugger
 
-Because the new debugger uses 2 windows and in most of the systems there is a limit on 5, after closing an opened window we can change back from classic to newer debugger.
+Because the new debugger uses 2 windows and in most of the systems there is a limit on 5 by default, after closing an opened window we can change back from classic to newer debugger.
 ![image](https://github.com/user-attachments/assets/de0e084e-8601-4e6e-a8aa-5781fd5175ea)
 
 
