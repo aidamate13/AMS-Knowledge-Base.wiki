@@ -27,10 +27,6 @@
 
 > > >  Batch Input
 
-> > > Upload file from presentation layer (Desktop)
-
-> > > Download file to presentation layer (Desktop)
-
 > > > [Upload file to application server (AL11)](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Upload-file-to-application-server-(AL11))
 
 > > > [Download file from application server (AL11) abap](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Download-file-from-application-server-(AL11)-abap)
