@@ -39,7 +39,7 @@
 > > > Fiori Catalogs creation
 
 ## oData
-> > > BP Creation
+> > > [BP Creation](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/oData-BP-Creation)
 
 ##  Queries
 
