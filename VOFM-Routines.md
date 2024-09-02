@@ -1,6 +1,7 @@
 VOFM routines in SAP are custom ABAP routines used primarily in the Sales and Distribution (SD) module to modify or extend standard SAP functionality. The purpose of these routines is to allow for custom logic in key processes such as pricing, output determination, and copying controls, making them highly useful for tailoring SAP to meet specific business needs.
 
 **Key Purposes of VOFM Routines**
+
 **1.Custom Pricing Logic:**
 
 * VOFM routines are often used to create custom pricing logic in the pricing procedures of SAP SD.
