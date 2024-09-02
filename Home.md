@@ -42,7 +42,7 @@
 
 ##  Routines
 
-
+> > > [VOFM Routines](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/VOFM-Routines)
 
 ##  Validations/Substitutions
 
