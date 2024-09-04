@@ -1,12 +1,13 @@
 # SAP logon Autofill/Autocomplete
 
+> [!NOTE]
+> The theme that is used is SAP Signature theme.
+
 ### Keep your autofill with you.
 
 In case you change workstation unfortunately you will lose the history of the fields (when you press backspace or space) for ex. SE11 -> Radio Button Database Table.
 
 If you want to keep the autofill/autocomplete data to your new machine, you should follow the steps below.
-
-The image is on the SAP Signature Theme.
 
 ![image](https://github.com/user-attachments/assets/deac124f-4deb-4191-8353-3a58776bbf16)
 
