@@ -74,4 +74,4 @@
 
 > > > [SAP Logon ‐ Autofill/Autocomplete](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/SAP-%E2%80%90-Autofill-Autocomplete)
 
-> > > [SAP Logon ‐ Connections]()
+> > > [SAP Logon ‐ Connections](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/SAP-Connections)
