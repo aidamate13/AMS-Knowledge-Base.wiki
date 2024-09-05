@@ -42,26 +42,26 @@ Put a debugger as shown above.
 
 * Step 5 :- For the above requirement, the suitable BADI is given below.
 
-![image](https://github.com/user-attachments/assets/034ee516-4d17-476b-b470-ad64d17dd7ea)
+![image](https://github.com/user-attachments/assets/90fc70b6-0860-4c83-ae49-fc66da1c7d9a)
 
 In this BADI_MATERIAL_CHECK we have a dedicated method which we will use for our requirement.
 
-![image](https://github.com/user-attachments/assets/6110fb41-79f7-42fb-b5d0-24c5c7bbb2ad)
+![image](https://github.com/user-attachments/assets/22981793-f9d3-49e1-a533-43977fc27e17)
 
 
 ## **Implementing Classic BADI for our requirement :-**
 
 * Step 1 :- Go to SE19 transaction code and select Classic BADI radio button.
 
-![image](https://github.com/user-attachments/assets/e2f7da54-1536-45d2-b50a-8cef34e7be4c)
+![image](https://github.com/user-attachments/assets/ba4f26aa-c5f4-45a9-b3d1-f73d5f16be82)
 
 * Step 2 :- Pass the name of the BADI that we have found above in the debugging and click on create button.
 
-![image](https://github.com/user-attachments/assets/7ad77e2e-50fb-42bc-acac-3a08bb2bbd99)
+![image](https://github.com/user-attachments/assets/08962a59-9ff3-46f7-a93e-e5c385b4d19d)
 
 Provide a implementation name for our BADI.
 
-![image](https://github.com/user-attachments/assets/1a2f7f7d-55de-4343-a9aa-0a5be574bd83)
+![image](https://github.com/user-attachments/assets/879fb311-cf1f-4b30-9c14-c7db25909be4)
 
 * Step 3 :- Click on the interface tab → The name of the implementing class will be appeared automatically.
 
