@@ -23,7 +23,7 @@
 
 
 ##  Reports
-> > >  Double Click Event in OOPS ALV
+> > >  [Double Click Event in OOPS ALV](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Double-Click-Event-in-OOPS-ALV)
 
 > > >  Batch Input
 
