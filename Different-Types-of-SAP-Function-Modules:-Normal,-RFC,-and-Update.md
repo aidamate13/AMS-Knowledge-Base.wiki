@@ -88,3 +88,58 @@ Press enter.
 ![image](https://github.com/user-attachments/assets/ef55a7d1-9c42-4e6c-9271-5e850d13f3fa)
 
 * Step 6 :- Click on Connection test.
+
+![image](https://github.com/user-attachments/assets/54173f3e-7418-41d1-93bb-c5ce44e3a729)
+
+As you can see connection was successful.
+
+
+## Part 3 :- Calling RFC in the program.
+
+* Step 1 :- Go to ABAP editor and create a executable program.
+
+* Step 2 :- Follow the below program.
+
+![image](https://github.com/user-attachments/assets/6d7f45f8-d3d1-4429-85c5-41034b2283f2)
+
+We have used the destination of our RFC.
+
+```
+*Start of Program
+***********************
+
+DATA : lt_ekko TYPE TABLE OF ekko,
+       lt_ekpo TYPE TABLE OF ekpo,
+       gv_msg  TYPE string.
+
+PARAMETERS : p_lifnr TYPE lifnr,
+             p_ebeln TYPE ebeln.
+
+START-OF-SELECTION.
+
+  CALL FUNCTION 'ZAR_VENDOR_PO' DESTINATION 'ZDRFC'
+    EXPORTING
+      ip_lifnr = p_lifnr
+      ip_ebeln = p_ebeln
+    IMPORTING
+      ep_msg   = gv_msg
+    TABLES
+      ot_ekko  = lt_ekko
+      ot_ekpo  = lt_ekpo.
+
+  IF lt_ekko is not INITIAL.
+
+    CL_DEMO_OUTPUT=>DISPLAY( lt_ekko ).
+
+  ELSEIF lt_ekpo[] is not INITIAL.
+    CL_DEMO_OUTPUT=>DISPLAY( lt_ekpo ).
+
+  ELSE.
+    WRITE : gv_msg.
+
+  ENDIF.
+
+**********************************
+*End of Program
+
+```
