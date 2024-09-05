@@ -38,7 +38,8 @@
 
 
 ## Print outs / Forms
-> > > Adobe Form Layout
+> > > Adobe Form Interface
+> > > [Adobe Form Layout](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Designing-Layout-in-Adobe-Forms)
 
 ## Cloud
 ### Forms
