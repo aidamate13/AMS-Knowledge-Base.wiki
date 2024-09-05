@@ -42,6 +42,8 @@
 
 > > > [Adobe Form Layout](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Designing-Layout-in-Adobe-Forms)
 
+> > > Smartform PDF as an E-Mail Attachment
+
 ## Cloud
 ### Forms
 > > > [Transport Form](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Change-and-Transport-and-existing-Adobe-forms)
