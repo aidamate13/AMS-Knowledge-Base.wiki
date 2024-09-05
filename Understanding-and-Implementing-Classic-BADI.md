@@ -61,7 +61,7 @@ In this BADI_MATERIAL_CHECK we have a dedicated method which we will use for our
 
 Provide a implementation name for our BADI.
 
-![image](https://github.com/user-attachments/assets/72f82f26-ffcc-44f6-a6dc-4825919f8d91)
+![image](https://github.com/user-attachments/assets/1a2f7f7d-55de-4343-a9aa-0a5be574bd83)
 
 * Step 3 :- Click on the interface tab → The name of the implementing class will be appeared automatically.
 
