@@ -236,3 +236,16 @@ CALL METHOD lo_grid1->set_table_for_first_display
 *&End of  Program
 *&---------------------------------------------------------------------
 ``` 
+
+Execution example
+
+Press F8 to execute.
+
+![image](https://github.com/user-attachments/assets/92b2799d-f26a-4a36-a23b-1ef3cdb6d8c4)
+
+![image](https://github.com/user-attachments/assets/c26b6d0e-6e42-4426-a779-bd23d849cba9)
+
+Now double click on any row.
+
+![image](https://github.com/user-attachments/assets/72f04b7d-2c22-4f69-b96f-4bc72cd09b9e)
+
