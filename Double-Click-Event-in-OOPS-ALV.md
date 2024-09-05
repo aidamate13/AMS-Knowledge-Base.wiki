@@ -1,4 +1,4 @@
-_DOUBLE_CLICK is an event in the ALV grid control and this is triggered when the user double clicks a selected cell._
+[!NOTE] DOUBLE_CLICK is an event in the ALV grid control and this is triggered when the user double clicks a selected cell.
 
 To understand it more clearly, we will take requirement and implement it
 Requirement :-
