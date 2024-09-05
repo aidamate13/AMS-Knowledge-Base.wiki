@@ -237,7 +237,7 @@ CALL METHOD lo_grid1->set_table_for_first_display
 *&---------------------------------------------------------------------
 ``` 
 
-Execution example
+**Execution Example**
 
 Press F8 to execute.
 
