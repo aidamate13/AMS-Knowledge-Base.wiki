@@ -79,6 +79,13 @@ DATA: lt_qmel TYPE STANDARD TABLE OF st_qmel,
       lt_ihpa TYPE STANDARD TABLE OF ihpa,
       wa_ihpa TYPE ihpa.
 
+TYPES: BEGIN OF st_delete,
+         mandt   TYPE mandt,
+         objnr   TYPE ihpa-objnr,
+         parvw   TYPE ihpa-parvw,
+         counter TYPE ihpa-counter,
+       END OF st_delete.
+
 TYPES: BEGIN OF st_alv,
          checked TYPE c,
          qmnum   TYPE qmel-qmnum,
@@ -91,7 +98,9 @@ DATA: gv_repid    TYPE sy-repid,
       gt_out_alv  TYPE STANDARD TABLE OF st_alv,
       gt_fieldcat TYPE slis_t_fieldcat_alv,
       wa_fieldcat LIKE LINE OF gt_fieldcat,
-      gs_layout   TYPE slis_layout_alv.
+      gs_layout   TYPE slis_layout_alv,
+      lt_delete   TYPE STANDARD TABLE OF st_delete,
+      wa_delete   TYPE st_delete.
 
 "Selection Screen
 SELECTION-SCREEN: BEGIN OF BLOCK b1 WITH FRAME TITLE TEXT-000.
@@ -218,11 +227,21 @@ FORM build_layout.
 ENDFORM.
 
 FORM user_command USING pi_ucomm LIKE sy-ucomm
-                          pi_selfield TYPE slis_selfield.
+                        pi_selfield TYPE slis_selfield.
 
   CASE pi_ucomm.
     WHEN 'DEL_ROW'.
-      BREAK e0005842.
+
+      LOOP AT gt_out_alv INTO wa_out_alv WHERE checked = 'X'.
+        MOVE-CORRESPONDING: wa_out_alv TO wa_delete.
+        wa_delete-mandt = sy-mandt.
+        APPEND wa_delete TO lt_delete.
+      ENDLOOP.
+
+      DELETE ihpa FROM TABLE lt_delete.
+      IF sy-subrc EQ 0.
+        COMMIT WORK AND WAIT.
+      ENDIF.
   ENDCASE.
 
 ENDFORM.
