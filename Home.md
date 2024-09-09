@@ -24,8 +24,10 @@
 > > > VL01N/VL02N/VL03N - Outbound Delivery
 
 
-##  Reports
-> > >  [Double Click Event in OOPS ALV](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Double-Click-Event-in-OOPS-ALV)
+##  Reports / ALV
+> > >  [ALV - Double Click Event in OOPS ALV](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Double-Click-Event-in-OOPS-ALV)
+
+> > >  [ALV - REUSE_ALV_GRID_DISPLAY with new button on GUI_STATUS]()
 
 > > >  Batch Input
 
