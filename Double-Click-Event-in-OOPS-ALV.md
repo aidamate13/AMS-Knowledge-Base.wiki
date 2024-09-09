@@ -72,7 +72,8 @@ Step 13 :- We will find the field catalog for VBAP table and call method set tab
 ![image](https://github.com/user-attachments/assets/54d4568e-fc78-4bde-a4d1-523ab05c16c8)
 
 
-``` 
+```abap
+
 *&---------------------------------------------------------------------*
 *& Report ZAR_DOCUBLE_CLICK_EVENT
 *&---------------------------------------------------------------------*
