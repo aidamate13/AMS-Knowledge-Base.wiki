@@ -106,7 +106,7 @@ We have used the destination of our RFC.
 
 
 ## Code Example :-
-```
+```abap
 *Start of Program
 ***********************
 
