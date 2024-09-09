@@ -88,7 +88,7 @@ It will return me true or false, whether mail is send or not.
 
 ![image](https://github.com/user-attachments/assets/a7154382-0f8a-4575-8a69-fc4de5b8cfa8)
 
-```
+```abap
 *&---------------------------------------------------------------------*
 *& Report ZAR_SMARTFORM_MAIL
 *&---------------------------------------------------------------------*
@@ -313,8 +313,3 @@ else.
   message 'Message Mail is not sent' type 'E'.
 endif.
 ```
-
-
-
-
-
