@@ -50,6 +50,8 @@
 
 > > > [Display Logo in Smartform](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Display-logo-in-Smartform)
 
+> > > [How to find the Form or the Drive report](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/How-to-find-the-%22Form-Smartform-Adobe-Form%22-or-the-%22Drive-report%22)
+
 ## Cloud
 ### Forms
 > > > [Transport Form](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Change-and-Transport-and-existing-Adobe-forms)
