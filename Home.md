@@ -46,7 +46,7 @@
 
 > > > [Smartform PDF as an E-Mail Attachment](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Smartform-PDF-as-an-E%E2%80%90Mail-Attachment)
 
-> > > Convert Smartform output into pdf
+> > > [Convert Smartform output into pdf](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Convert-Smartform-into-PDF)
 
 ## Cloud
 ### Forms
