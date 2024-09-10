@@ -48,6 +48,8 @@
 
 > > > [Convert Smartform output into pdf](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Convert-Smartform-into-PDF)
 
+> > > Display Logo in Smartform
+
 ## Cloud
 ### Forms
 > > > [Transport Form](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Change-and-Transport-and-existing-Adobe-forms)
