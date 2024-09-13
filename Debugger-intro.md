@@ -85,7 +85,7 @@ There are also other useful information and buttons on top.
 
 4. If you cannot find the on which line is your cursor, just simple click the button. It will “move” you to the cursor location even if you are on a different stack.
 
-![image](https://github.com/user-attachments/assets/24523c22-eca5-420c-ab52-16e437611450)
+![image](https://github.com/user-attachments/assets/0e51448b-06a5-40fb-90fb-d2585864b659)
 
 ### Is there any other way to trigger the debugger?
 
