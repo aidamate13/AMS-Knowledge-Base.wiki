@@ -84,7 +84,7 @@
 
 > > > [How to debug a background Job - JOB Debugging](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Debugging-in-Background-Jobs)
 
-> > > [How to debug a table to modify the entries - Table Debugging]()
+> > > [How to debug a table to modify the entries - Table Debugging](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/How-to-debug-a-table-to-modify-the-entries)
 
 > > > [How to debug a workflow - Workflow Debugging]()
 
