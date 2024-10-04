@@ -29,7 +29,7 @@
 
 > > >  [ALV - REUSE_ALV_GRID_DISPLAY with new button on GUI_STATUS](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/ALV-%E2%80%90-Reuse-alv-grid-with-button)
 
-> > >  Batch Input
+> > > [Batch Input](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Batch-Input)
 
 > > > [Upload file to application server (AL11)](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Upload-file-to-application-server-(AL11))
 
