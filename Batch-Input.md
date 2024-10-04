@@ -77,6 +77,7 @@ ii) create a type structure of all the fields of uploaded and file and define in
 
 iii)filename type is string, therefore we need to perform explicit type casting of our uploaded file, otherwise it will generate type conflict error at runtime.
 
+```abap
 report ZAR_MM01_RE1
        no standard page heading line-size 255.
 
@@ -240,3 +241,4 @@ FORM BDC_FIELD USING FNAM FVAL.
     ls_BDCDATA-FVAL = FVAL.
     APPEND ls_BDCDATA to lt_BDCDATA.
 ENDFORM.
+```
