@@ -1,4 +1,4 @@
-### Intro
+## Intro
 
 When it’s not possible to download the notes from the t-code SNOTE we can implement them manually.
 
@@ -31,7 +31,7 @@ We can create a temp fold in Desktop and add both files inside:
 
 Now, in order to run the program, we must use CMD or Windows PowerShell.
 
-### For the PowerShell and CMD execution:
+## For the PowerShell and CMD execution:
 
 Hold shift on keyboard and right click on the empty space of the folder. It shows the following option and we click on it:
 
@@ -57,7 +57,7 @@ The program returns a new file that is .zip and need to be unzipped by a common 
 
 ![image](https://github.com/user-attachments/assets/8af2e028-184b-49d7-97e9-15f18de9d13c)
 
-### Note Implementation
+## Note Implementation
 
 Now we have to go to SE38 and execute the report: SCWN_REGISTER_NOTES
 
