@@ -16,7 +16,7 @@ After that you have successfully remove the minutes from the timestamp.
 
 To convert it back to milliseconds multiple by 10.000.
 
-![image](https://github.com/user-attachments/assets/d7d12f86-738e-4c58-a002-3be91454ea38)
+![image](https://github.com/user-attachments/assets/dbd9e46b-e006-4685-8ebd-6a55a3af9e22)
 
 ``` ABAP
 
