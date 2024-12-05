@@ -68,7 +68,8 @@
 
 ##  Queries
 
-
+##  Timestamp
+> > > [Timestamps for SAP](https://github.com/aidamate13/AMS-Knowledge-Base/wiki/Timestamp-on-SAP)
 
 ##  Routines
 
