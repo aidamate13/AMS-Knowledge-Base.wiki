@@ -20,6 +20,8 @@ To convert it back to milliseconds multiple by 10.000.
 
 ``` ABAP
 
+  DATA: from_tst TYPE cest1-timestmp.
+
   CALL FUNCTION 'RKE_TIMESTAMP_CONVERT_INPUT'
     EXPORTING
       i_date     = sy-datum
@@ -29,7 +31,7 @@ To convert it back to milliseconds multiple by 10.000.
     IMPORTING
       e_timestmp = from_tst.
 
-  from_tst_minus = ( from_tst / 10000 ) - ( p_min * 60 ).
-  from_tst_minus = from_tst * 10000.
+  from_tst = ( from_tst / 10000 ) - ( p_min * 60 ).
+  from_tst = from_tst * 10000.
 
 ```
