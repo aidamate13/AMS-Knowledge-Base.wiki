@@ -7,8 +7,7 @@ Example of problem on download:
 ![image](https://github.com/user-attachments/assets/6388b5f2-d7cd-4ae9-9d8c-bb890869e548)
 
 We check if the note already exist in the system by using t-code SNOTE and then select Note Browser: 
-
-![image](https://github.com/user-attachments/assets/194a009c-bda5-4e6a-9db0-9c57a015c0e2)
+![image](https://github.com/user-attachments/assets/87328bb2-deea-467a-b0f2-48a5a867af05)
 
 We insert the note number and press execute.
 
